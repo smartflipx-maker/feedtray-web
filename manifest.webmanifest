@@ -1,6 +1,6 @@
 {
-  "name": "FeedTray",
-  "short_name": "FeedTray",
+  "name": "KlipTray",
+  "short_name": "KlipTray",
   "description": "Your Waiting Room for Memes",
   "start_url": "./",
   "scope": "./",
